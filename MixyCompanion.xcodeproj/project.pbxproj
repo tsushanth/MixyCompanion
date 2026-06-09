@@ -1,0 +1,483 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0083EE4D83AC4493A2B1C92D /* MashEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B29B5EFA91CC9E657827E89 /* MashEngine.swift */; };
+		092860AE7FF5B052F46C6DE9 /* MixyWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39EA3D174465DAE62DD008F9 /* MixyWidgetBundle.swift */; };
+		19252A8B00D2975E876579D2 /* MashAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAFE89D611A73CD866B82467 /* MashAttributes.swift */; };
+		21BD4C9A653AB12023CAF80A /* CarPlaySceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42B44C3F4F42EAAA2118E11E /* CarPlaySceneDelegate.swift */; };
+		6E4772182585D4EC09B3F46F /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1833A6C4B15D23E8EE9399E /* RootView.swift */; };
+		8D802484D0F222D9DEB59404 /* MixyCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB5D00A4E4EC627B0980F58E /* MixyCompanionApp.swift */; };
+		94E307442AACA6678F767CD9 /* MixyCompanionLiveActivity.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 54A2A82483EEA45774375154 /* MixyCompanionLiveActivity.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		AB38D04ADD989A6C0F379B3E /* MashAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAFE89D611A73CD866B82467 /* MashAttributes.swift */; };
+		B6FBCB79118CE2143B5C4F3F /* ShazamService.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACDE0796AC8B849CA2E8643A /* ShazamService.swift */; };
+		C46B9470ECC5310CFD97B2A3 /* MixyModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5EC73CF66A994B3A0D281A0 /* MixyModels.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7BCBA5F118F4E5D2D8BED4F5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 72A4822CBA6F7CC8EAF496A8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 86A67C68F7AC3FB83B4073AB;
+			remoteInfo = MixyCompanionLiveActivity;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		201E6401A9FF03386990C8E5 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				94E307442AACA6678F767CD9 /* MixyCompanionLiveActivity.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		32B08C48D8D5BBBCE8DE3324 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		39EA3D174465DAE62DD008F9 /* MixyWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MixyWidgetBundle.swift; sourceTree = "<group>"; };
+		42B44C3F4F42EAAA2118E11E /* CarPlaySceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlaySceneDelegate.swift; sourceTree = "<group>"; };
+		54A2A82483EEA45774375154 /* MixyCompanionLiveActivity.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = MixyCompanionLiveActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		5B29B5EFA91CC9E657827E89 /* MashEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MashEngine.swift; sourceTree = "<group>"; };
+		5F82B7B41E0E2B21DE5F5979 /* MixyCompanion.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MixyCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		86C76F58BF10493FE7B26D5E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A1833A6C4B15D23E8EE9399E /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		AAFE89D611A73CD866B82467 /* MashAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MashAttributes.swift; sourceTree = "<group>"; };
+		AB5D00A4E4EC627B0980F58E /* MixyCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MixyCompanionApp.swift; sourceTree = "<group>"; };
+		ACDE0796AC8B849CA2E8643A /* ShazamService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShazamService.swift; sourceTree = "<group>"; };
+		F5EC73CF66A994B3A0D281A0 /* MixyModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MixyModels.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0CA320546C83A26B7A6051B3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5F82B7B41E0E2B21DE5F5979 /* MixyCompanion.app */,
+				54A2A82483EEA45774375154 /* MixyCompanionLiveActivity.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1FFDA65220E59B95BF2EC805 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A1833A6C4B15D23E8EE9399E /* RootView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4B93D5B0E5BCD47BEBFC0FB3 /* Shazam */ = {
+			isa = PBXGroup;
+			children = (
+				ACDE0796AC8B849CA2E8643A /* ShazamService.swift */,
+			);
+			path = Shazam;
+			sourceTree = "<group>";
+		};
+		8CAFCC70E82ECEE382872465 /* MixyCompanion */ = {
+			isa = PBXGroup;
+			children = (
+				86C76F58BF10493FE7B26D5E /* Info.plist */,
+				AB5D00A4E4EC627B0980F58E /* MixyCompanionApp.swift */,
+				AAE87A8D6DD6AA048C649687 /* Audio */,
+				9E89CB4E822808D848BD188E /* CarPlay */,
+				D38C492B79929B998652DA0C /* Models */,
+				4B93D5B0E5BCD47BEBFC0FB3 /* Shazam */,
+				1FFDA65220E59B95BF2EC805 /* Views */,
+			);
+			path = MixyCompanion;
+			sourceTree = "<group>";
+		};
+		95B422D358C5AF109DEC439F = {
+			isa = PBXGroup;
+			children = (
+				8CAFCC70E82ECEE382872465 /* MixyCompanion */,
+				A47EC0434F9C5221FE1356BF /* MixyCompanionLiveActivity */,
+				0CA320546C83A26B7A6051B3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9E89CB4E822808D848BD188E /* CarPlay */ = {
+			isa = PBXGroup;
+			children = (
+				42B44C3F4F42EAAA2118E11E /* CarPlaySceneDelegate.swift */,
+			);
+			path = CarPlay;
+			sourceTree = "<group>";
+		};
+		A47EC0434F9C5221FE1356BF /* MixyCompanionLiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				32B08C48D8D5BBBCE8DE3324 /* Info.plist */,
+				AAFE89D611A73CD866B82467 /* MashAttributes.swift */,
+				39EA3D174465DAE62DD008F9 /* MixyWidgetBundle.swift */,
+			);
+			path = MixyCompanionLiveActivity;
+			sourceTree = "<group>";
+		};
+		AAE87A8D6DD6AA048C649687 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				5B29B5EFA91CC9E657827E89 /* MashEngine.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		D38C492B79929B998652DA0C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F5EC73CF66A994B3A0D281A0 /* MixyModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		21547362015378B9E535EE4F /* MixyCompanion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7CE364E45311362C66A3EFA6 /* Build configuration list for PBXNativeTarget "MixyCompanion" */;
+			buildPhases = (
+				D53D358DB6CC8DDA45D63BCB /* Sources */,
+				201E6401A9FF03386990C8E5 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FA2CE73A89B4FD9BD5DFE0D4 /* PBXTargetDependency */,
+			);
+			name = MixyCompanion;
+			packageProductDependencies = (
+			);
+			productName = MixyCompanion;
+			productReference = 5F82B7B41E0E2B21DE5F5979 /* MixyCompanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+		86A67C68F7AC3FB83B4073AB /* MixyCompanionLiveActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6391318F941D4B33F9462C95 /* Build configuration list for PBXNativeTarget "MixyCompanionLiveActivity" */;
+			buildPhases = (
+				79EDB1E19A460999A5197B78 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MixyCompanionLiveActivity;
+			packageProductDependencies = (
+			);
+			productName = MixyCompanionLiveActivity;
+			productReference = 54A2A82483EEA45774375154 /* MixyCompanionLiveActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		72A4822CBA6F7CC8EAF496A8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					21547362015378B9E535EE4F = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					86A67C68F7AC3FB83B4073AB = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A420910857E8B79A7BE06CE0 /* Build configuration list for PBXProject "MixyCompanion" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 95B422D358C5AF109DEC439F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				21547362015378B9E535EE4F /* MixyCompanion */,
+				86A67C68F7AC3FB83B4073AB /* MixyCompanionLiveActivity */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		79EDB1E19A460999A5197B78 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB38D04ADD989A6C0F379B3E /* MashAttributes.swift in Sources */,
+				092860AE7FF5B052F46C6DE9 /* MixyWidgetBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D53D358DB6CC8DDA45D63BCB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				21BD4C9A653AB12023CAF80A /* CarPlaySceneDelegate.swift in Sources */,
+				19252A8B00D2975E876579D2 /* MashAttributes.swift in Sources */,
+				0083EE4D83AC4493A2B1C92D /* MashEngine.swift in Sources */,
+				8D802484D0F222D9DEB59404 /* MixyCompanionApp.swift in Sources */,
+				C46B9470ECC5310CFD97B2A3 /* MixyModels.swift in Sources */,
+				6E4772182585D4EC09B3F46F /* RootView.swift in Sources */,
+				B6FBCB79118CE2143B5C4F3F /* ShazamService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FA2CE73A89B4FD9BD5DFE0D4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 86A67C68F7AC3FB83B4073AB /* MixyCompanionLiveActivity */;
+			targetProxy = 7BCBA5F118F4E5D2D8BED4F5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		09400DE74BB5675AD9813B73 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = MixyCompanionLiveActivity/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.mixycompanion.MixyCompanion.LiveActivity;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4919DB0BB0377CDD571B4819 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		6A21DE12A83CF798CFAF9F6F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = MixyCompanion/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.mixycompanion.MixyCompanion;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		73F6CD7D52BEEAFD364C4BC9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = MixyCompanionLiveActivity/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.mixycompanion.MixyCompanion.LiveActivity;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B6FC2CED38E364269A0D7CCB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		FCF3CBD46776FF81FD859CE3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = MixyCompanion/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.mixycompanion.MixyCompanion;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6391318F941D4B33F9462C95 /* Build configuration list for PBXNativeTarget "MixyCompanionLiveActivity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				09400DE74BB5675AD9813B73 /* Debug */,
+				73F6CD7D52BEEAFD364C4BC9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7CE364E45311362C66A3EFA6 /* Build configuration list for PBXNativeTarget "MixyCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A21DE12A83CF798CFAF9F6F /* Debug */,
+				FCF3CBD46776FF81FD859CE3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A420910857E8B79A7BE06CE0 /* Build configuration list for PBXProject "MixyCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4919DB0BB0377CDD571B4819 /* Debug */,
+				B6FC2CED38E364269A0D7CCB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 72A4822CBA6F7CC8EAF496A8 /* Project object */;
+}
